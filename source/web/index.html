@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>三个 Agent，一个按钮</title>
+<meta name="description" content="DeepSeek 要买，Codex 要撤，Claude：但是，我拒绝！一段用代码画的滚动漫画。">
+<meta name="theme-color" content="#1B1220">
+<meta property="og:type" content="website">
+<meta property="og:title" content="三个 Agent，一个按钮">
+<meta property="og:description" content="DeepSeek 要买，Codex 要撤，Claude：但是，我拒绝！">
+<meta property="og:image" content="https://shangshang21.github.io/three-agents-one-button/stills/5.jpg">
+<meta property="og:url" content="https://shangshang21.github.io/three-agents-one-button/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<header class="mast">
+  <button id="auto" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="p" d="M5 3 L17 10 L5 17Z"/><path class="s" d="M5 3h4v14H5zM12 3h4v14h-4z"/></svg><b>自己放</b></button>
+  <button id="snd" type="button" aria-pressed="false"><svg viewBox="0 0 26 22" aria-hidden="true"><path d="M3 8H8L14 3V19L8 14H3Z"/><path class="w" d="M18 7C20 9 20 13 18 15M21 4C25 8 25 14 21 18"/><path class="x" d="M18 8L24 14M24 8L18 14"/></svg><b>静音</b></button>
+</header>
+<main id="film">
+  <h1 class="sr">三个 Agent，一个按钮</h1>
+  <div class="hint" aria-hidden="true"><span>往下滑</span></div>
+</main>
+<section class="end" id="end">
+  <div class="sheet">
+    <div class="bill">
+      <div class="half a"><div>
+        <h2>对账单</h2>
+        <p class="sub"><span>ETH/USDT</span><span>03:17 – 03:25</span></p>
+        <ul id="log"></ul>
+        <ul><li><time>03:20:33</time><b>Claude</b><span>我拒绝</span><i></i></li></ul>
+        <p class="arm"><time>03:21:07</time>胳膊 −1</p>
+      </div></div>
+      <button class="tape" type="button" aria-pressed="false" aria-label="揭开胶带"></button>
+      <div class="half b"><div>
+        <p class="arm" aria-hidden="true"><time>03:21:07</time>胳膊 −1</p>
+        <ul><li><time>03:23:40</time><b>Codex</b><span>胶带</span><i>−1</i></li><li><time>03:24:02</time><b>Claude</b><span>胳膊</span><i>+1</i></li><li><time>03:25:00</time><b>Claude</b><span>停</span><i></i></li></ul>
+        <dl><div><dt>买入</dt><dd>9</dd></div><div><dt>撤单</dt><dd>9</dd></div><div><dt>余额</dt><dd>200.00</dd></div></dl>
+        <p class="sum"><span>成交</span><b>0</b></p>
+        <p class="go"><a href="https://github.com/shangshang21/three-agents-one-button">源码</a><a href="https://github.com/shangshang21">做这个的人</a></p>
+      </div></div>
+    </div>
+  </div>
+</section>
+<p id="say" class="sr" role="status"></p>
+<noscript><p class="nojs">DeepSeek：买！Codex：撤！Claude：但是，我拒绝！</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
