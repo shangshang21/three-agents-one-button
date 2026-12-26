@@ -3,7 +3,7 @@
 import subprocess,sys,os,re,glob
 import tempfile
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; RAW=sys.argv[1].rstrip('/')+'/'; TMP=tempfile.mkdtemp()+'/'
-t=''.join(open(f,encoding='utf8').read() for f in glob.glob(R+'src/*.js')+glob.glob(R+'web/*.*') if not f.endswith('.css')); t=re.sub(r'(?m)//.*$|/\*[\s\S]*?\*/','',t)
+t=''.join(open(f,encoding='utf8').read() for f in glob.glob(R+'src/*.js')+glob.glob(R+'web/*.*') if not f.endswith('.css')); t=re.sub(r'(?m)(?<!:)//.*$|/\*[\s\S]*?\*/','',t)
 c=''.join(sorted(set(x for x in t if ord(x)>0x7f)|set(map(chr,range(32,127)))))
 os.makedirs(R+'public/fonts',exist_ok=True)
 for src,out,ax in (('NotoSansSC.ttf','ui','wght=400:900'),('NotoSerifSC.ttf','serif','wght=900')):
